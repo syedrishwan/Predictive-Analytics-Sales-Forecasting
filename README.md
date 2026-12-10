@@ -102,7 +102,7 @@ It provided practical experience in working with historical datasets and develop
 
 ## 👨‍💻 Author
 
-**Rishwan**
+**Syed Rishwan**
 
 Predictive Analytics Internship Project
 
